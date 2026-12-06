@@ -61,3 +61,9 @@ Common behind antivirus HTTPS scanning or a corporate proxy. Either:
   The app downloads the catalog file once and never scrapes gutenberg.org,
   in line with Project Gutenberg's [robot access policy](https://www.gutenberg.org/policy/robot_access.html).
 - Publication years: [Open Library Search API](https://openlibrary.org/dev/docs/api/search).
+
+## License
+
+[MIT](LICENSE). Project Gutenberg ebooks and catalog data are subject to
+[Project Gutenberg's own terms](https://www.gutenberg.org/policy/license.html);
+Open Library data is provided by the Internet Archive.
