@@ -13,7 +13,7 @@ Made for a literary experiment: let chance pick the book.
 
 ## Use it online
 
-**<https://aniruddh-hue.github.io/gutenberg-shuffle/>**
+**<https://shuffle-books.github.io/gutenberg-shuffle/>**
 
 The online version is a static page (`site/index.html`) hosted on GitHub Pages.
 It loads a pre-built `catalog.json`, picks a random book in your browser and
