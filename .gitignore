@@ -1,0 +1,11 @@
+# Local data built or downloaded at runtime
+gutenberg.db
+gutenberg.db.tmp
+pubyears.db
+pg_catalog.csv
+pg_catalog.csv.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
