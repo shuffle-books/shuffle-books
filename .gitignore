@@ -12,3 +12,4 @@ __pycache__/
 
 # Built by GitHub Actions (build_static.py)
 site/catalog.json
+site/flags/

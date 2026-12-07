@@ -21,6 +21,22 @@ looks up the first-published year on Open Library, caching answers in your
 browser. A GitHub Actions workflow (`.github/workflows/pages.yml`) rebuilds the
 catalog with `build_static.py` and redeploys every Monday, and on every push.
 
+## Visit counter
+
+The footer of the online version shows visits by country, for example
+`2,418 visits · 🇮🇳 1,102 · 🇺🇸 391 · 🇬🇧 167 · 🇩🇪🇫🇷🇨🇦🇯🇵 +23`. Hovering over
+(or tapping) a flag shows the country's name and count.
+
+- Counted by a small Cloudflare Worker (`cloudflare/worker.js`) with a D1
+  database (`cloudflare/schema.sql`). Only one row per country is stored: no IP
+  addresses, cookies or other visitor details.
+- Each browser counts once per day. Countries with fewer than 3 visits never get
+  a flag of their own; they're only included in the "+N" number.
+- The page's `COUNTER_URL` (in `site/index.html`) points at the Worker. Leave it
+  empty to hide the line.
+- Flag images: [flag-icons](https://github.com/lipis/flag-icons) (MIT), added
+  during the deploy.
+
 ## Run it locally
 
 Needs Python 3.8+ and nothing else (standard library only).

@@ -26,6 +26,13 @@ jobs:
           python-version: "3.12"
       - name: Build catalog.json from the Project Gutenberg catalog
         run: python build_static.py
+      - name: Add flag images for the visit counter (flag-icons, MIT)
+        run: |
+          npm pack flag-icons@7.2.3 --silent
+          tar -xzf flag-icons-7.2.3.tgz package/flags/4x3 package/LICENSE
+          mkdir -p site/flags
+          cp package/flags/4x3/*.svg site/flags/
+          cp package/LICENSE site/flags/LICENSE.txt
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
