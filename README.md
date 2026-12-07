@@ -30,8 +30,9 @@ The footer of the online version shows visits by country, for example
 - Counted by a small Cloudflare Worker (`cloudflare/worker.js`) with a D1
   database (`cloudflare/schema.sql`). Only one row per country is stored: no IP
   addresses, cookies or other visitor details.
-- Each browser counts once per day. Countries with fewer than 3 visits never get
-  a flag of their own; they're only included in the "+N" number.
+- Each browser counts once per day. Every country gets a flag from its first
+  visit (`MIN_VISITS` in `site/index.html`); countries beyond the strip are
+  included in the "+N" number.
 - The page's `COUNTER_URL` (in `site/index.html`) points at the Worker. Leave it
   empty to hide the line.
 - Flag images: [flag-icons](https://github.com/lipis/flag-icons) (MIT), added
